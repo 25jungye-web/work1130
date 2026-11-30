@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2022 개정 교육과정 총론 — 초등학교 교사 가이드</title>
+  <meta name="description" content="2022 개정 교육과정 총론 초등학교 핵심 요약 인터랙티브 웹 가이드" />
+
+  <!-- PDF.js CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+
+  <!-- Local CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    /* ---- page-local overrides ---- */
+    .hero-title { font-size: 38px; }
+    .closing-section {
+      background: var(--blue);
+      color: #fff;
+      padding: 0;
+      max-width: none;
+    }
+    .closing-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 70px 32px;
+      text-align: center;
+    }
+    .closing-section .section-title {
+      color: #fff;
+      font-size: 34px;
+    }
+    .closing-section .section-desc {
+      color: rgba(255,255,255,0.75);
+    }
+    .closing-card {
+      background: var(--bg-surface);
+      border: 2.5px solid var(--ink-primary);
+      border-radius: 24px;
+      box-shadow: 6px 6px 0 var(--ink-primary);
+      padding: 36px 48px;
+      max-width: 560px;
+      margin: 32px auto 0;
+    }
+    .closing-card p {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      margin-top: 10px;
+    }
+    .contact-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--mint-tint);
+      border: 2px solid var(--ink-primary);
+      border-radius: var(--radius-pill);
+      padding: 10px 24px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink-primary);
+      box-shadow: 2px 3px 0 var(--ink-primary);
+      margin-top: 20px;
+    }
+    /* gradient hero pop circles */
+    .hero-pop-wrap {
+      position: relative;
+      padding: 20px;
+    }
+    /* checklist */
+    .checklist {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .checklist li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      background: var(--bg-surface);
+      border: 2px solid var(--ink-primary);
+      border-radius: 12px;
+      padding: 12px 16px;
+      font-size: 13px;
+      color: var(--ink-secondary);
+      box-shadow: 2px 3px 0 var(--ink-primary);
+      transition: transform 0.15s;
+    }
+    .checklist li:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 4px 5px 0 var(--ink-primary);
+    }
+    .checklist .check-icon {
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      flex-shrink: 0;
+      border: 2px solid var(--ink-primary);
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===== TOP RAINBOW BAR ===== -->
+<div class="rainbow-bar" aria-hidden="true">
+  <span></span><span></span><span></span><span></span><span></span>
+</div>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="top">
+  <a class="navbar-brand" href="#top">
+    <span class="pill">2022 개정</span>
+    <span class="title">교육과정 초등학교 가이드</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#video-section">📹 영상</a></li>
+    <li><a href="#summary-section">📋 핵심 요약</a></li>
+    <li><a href="#pdf-section">📄 PDF</a></li>
+    <li><a href="#roadmap-section">🗺 로드맵</a></li>
+    <li><a href="#checklist-section">✅ 체크리스트</a></li>
+  </ul>
+</nav>
+
+<!-- ===== HERO ===== -->
+<div style="max-width:1200px;margin:0 auto;padding:60px 32px 40px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;" class="hero-grid">
+
+  <!-- Left -->
+  <div>
+    <span class="hero-kicker">🎒 초등학교 교사용 핵심 가이드</span>
+    <h1 class="hero-title">
+      시선을 사로잡는<br><span class="accent" style="color:var(--blue);">2022 개정<br>교육과정 총론</span>
+    </h1>
+    <p class="hero-desc">
+      2022 개정 교육과정의 핵심 비전·역량·교수학습 방향을 초등학교 교사 관점에서 정리했습니다.
+      아래 영상과 PDF를 통해 빠르게 이해해 보세요.
+    </p>
+    <div class="hero-actions">
+      <a href="#video-section" class="btn btn-primary">📹 영상 보기</a>
+      <a href="#pdf-section" class="btn btn-secondary">📄 PDF 확인</a>
+      <a href="assets/핵심요약.pdf" download class="btn btn-outline">⬇ 다운로드</a>
+    </div>
+  </div>
+
+  <!-- Right: floating card -->
+  <div class="hero-pop-wrap">
+    <!-- decorative circles -->
+    <div class="deco-circle" style="width:120px;height:120px;background:var(--yellow);top:-20px;right:10px;"></div>
+    <div class="deco-circle" style="width:80px;height:80px;background:var(--mint);bottom:10px;left:0;"></div>
+    <div class="deco-circle" style="width:60px;height:60px;background:var(--pink);bottom:-10px;right:30px;"></div>
+
+    <div class="hero-card">
+      <h3>📊 개정 핵심 수치</h3>
+      <div class="stat-grid">
+        <div class="stat-item">
+          <span class="stat-num" style="color:var(--coral);">+98h</span>
+          <span class="stat-label">1~2학년 수업시수 증가</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num" style="color:var(--blue);">6대</span>
+          <span class="stat-label">핵심 역량</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num" style="color:var(--mint);">64h</span>
+          <span class="stat-label">안전교육 시수</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num" style="color:var(--purple);">2025</span>
+          <span class="stat-label">1·2학년 적용 연도</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- divider -->
+<div class="rainbow-bar" style="opacity:0.35;"><span></span><span></span><span></span><span></span><span></span></div>
+
+<!-- ===== VIDEO SECTION ===== -->
+<section id="video-section">
+  <div class="reveal">
+    <span class="section-kicker kicker-blue">📹 모션 그래픽 요약 영상</span>
+    <h2 class="section-title">42초로 보는 2022 개정 교육과정</h2>
+    <p class="section-desc">핵심 내용을 경쾌한 BGM과 함께 애니메이션으로 정리했습니다. 재생 버튼을 눌러 시작하세요.</p>
+  </div>
+
+  <div class="reveal reveal-delay-1">
+    <div class="video-wrapper">
+      <video id="main-video" src="assets/요약모션그래픽.mp4" preload="metadata" playsinline></video>
+
+      <!-- overlay -->
+      <div class="video-overlay" id="video-overlay">
+        <div class="play-btn" title="재생">▶</div>
+        <p>클릭하여 재생</p>
+      </div>
+    </div>
+
+    <!-- custom controls -->
+    <div class="video-controls">
+      <button class="ctrl-btn" id="play-pause" title="재생/일시정지">▶</button>
+      <div class="progress-track" id="progress-track" title="탐색">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+      <span class="time-label" id="time-label">0:00 / 0:00</span>
+      <button class="ctrl-btn" id="mute-btn" title="음소거">🔊</button>
+      <button class="ctrl-btn" id="fullscreen-btn" title="전체화면">⛶</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== KPI ROW ===== -->
+<section id="summary-section" style="padding-top:0;">
+  <div class="reveal">
+    <span class="section-kicker kicker-coral">📊 핵심 지표</span>
+    <h2 class="section-title">한눈에 보는 주요 변화</h2>
+    <p class="section-desc">2022 개정 교육과정이 가져온 주요 수치와 방향을 확인하세요.</p>
+  </div>
+
+  <div class="kpi-row reveal reveal-delay-1">
+    <div class="kpi-box" style="background:var(--coral);color:#fff;">
+      <span class="kpi-num" data-count="98" data-suffix="h">0h</span>
+      <span class="kpi-desc">1~2학년<br>수업시수 증가</span>
+    </div>
+    <div class="kpi-box" style="background:var(--yellow);color:var(--ink-primary);">
+      <span class="kpi-num" data-count="6" data-suffix="대">0대</span>
+      <span class="kpi-desc">핵심 역량<br>영역</span>
+    </div>
+    <div class="kpi-box" style="background:var(--mint);color:#fff;">
+      <span class="kpi-num" data-count="64" data-suffix="h">0h</span>
+      <span class="kpi-desc">안전한 생활<br>시수 확보</span>
+    </div>
+    <div class="kpi-box" style="background:var(--purple);color:#fff;">
+      <span class="kpi-num" data-count="34" data-suffix="h">0h</span>
+      <span class="kpi-desc">한글 교육<br>시수 추가</span>
+    </div>
+  </div>
+
+  <!-- TABS: 핵심 내용 -->
+  <div class="tab-group reveal reveal-delay-2">
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="vision">🎯 비전과 역량</button>
+      <button class="tab-btn" data-tab="curriculum">📚 교육과정 구조</button>
+      <button class="tab-btn" data-tab="teaching">🏫 교수학습 방향</button>
+      <button class="tab-btn" data-tab="eval">📝 평가 방향</button>
+    </div>
+
+    <!-- 비전과 역량 -->
+    <div class="tab-panel active" data-panel="vision">
+      <div class="card-grid">
+        <div class="info-card">
+          <div class="card-header">
+            <div class="card-icon" style="background:var(--coral-tint);">🌍</div>
+            <div class="card-header-text">
+              <h3>포용성과 창의성</h3>
+              <p>VISION · 비전</p>
+            </div>
+          </div>
+          <div class="card-body">
+            <p>포용성과 창의성을 갖춘 <strong>주도적인 사람</strong>을 기르는 것이 2022 개정 교육과정의 핵심 비전입니다. 학생이 자신의 삶과 학습을 주도적으로 이끌 수 있도록 지원합니다.</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <div class="card-header">
+            <div class="card-icon" style="background:var(--yellow-tint);">💡</div>
+            <div class="card-header-text">
+              <h3>자기주도 역량</h3>
+              <p>COMPETENCY 01</p>
+            </div>
+          </div>
+          <div class="card-body">
+            <p>자신의 삶을 적극적으로 개척하고 학습 과정 전반을 스스로 계획·실행·성찰하는 <strong>자기관리 역량</strong>을 함양합니다.</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <div class="card-header">
+            <div class="card-icon" style="background:var(--mint-tint);">🤝</div>
+            <div class="card-header-text">
+              <h3>공동체 역량</h3>
+              <p>COMPETENCY 02</p>
+            </div>
+          </div>
+          <div class="card-body">
+            <p>지역·국가·지구 공동체의 구성원으로서 다양성을 존중하고 협력하며, 지속 가능한 미래를 함께 만들어 가는 역량을 기릅니다.</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <div class="card-header">
+            <div class="card-icon" style="background:var(--blue-tint);">🧠</div>
+            <div class="card-header-text">
+              <h3>창의적 사고</h3>
+              <p>COMPETENCY 03</p>
+            </div>
+          </div>
+          <div class="card-body">
+            <p>문제를 발견하고 다양한 관점에서 해석하며, 새로운 아이디어를 만들어 실생활에 적용하는 <strong>창의적 사고 역량</strong>을 개발합니다.</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <div class="card-header">
+            <div class="card-icon" style="background:var(--purple-tint);">📖</div>
+            <div class="card-header-text">
+              <h3>지식정보처리</h3>
+              <p>COMPETENCY 04</p>
+            </div>
+          </div>
+          <div class="card-body">
+            <p>디지털·AI 환경에서 필요한 정보를 탐색·분석·활용하고, 미디어를 비판적으로 이해하는 <strong>지식정보처리 역량</strong>을 강화합니다.</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <div class="card-header">
+            <div class="card-icon" style="background:var(--coral-tint);">🗣</div>
+            <div class="card-header-text">
+              <h3>의사소통 역량</h3>
+              <p>COMPETENCY 05·06</p>
+            </div>
+          </div>
+          <div class="card-body">
+            <p>다양한 맥락에서 자신의 생각·감정·경험을 명확히 표현하고 타인의 말을 경청·이해하는 의사소통 역량과 심미적 감성 역량을 함양합니다.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 교육과정 구조 -->
+    <div class="tab-panel" data-panel="curriculum">
+      <div class="card-grid">
+        <div class="info-card">
+          <div class="card-header">
+            <div class="card-icon" style="background:var(--coral-tint);">1️⃣</div>
+            <div class="card-header-text"><h3>1~2학년 개편</h3><p>GRADE 1–2</p></div>
+          </div>
+          <div class="card-body">
+            <p>통합교과 개편, 한글교육 34h 추가, 안전한 생활 64h 편성, 신체 활동 중심 체육·예술 강화. 수업시수 <strong>+98시간</strong> 증가.</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <div class="card-header">
+            <div class="card-icon" style="background:var(--yellow-tint);">📐</div>
+            <div class="card-header-text"><h3>깊이 있는 학습</h3><p>DEEP LEARNING</p></div>
+          </div>
+          <div class="card-body">
+            <p>교과 핵심 아이디어 중심으로 내용을 재구조화하여 단순 암기가 아닌 <strong>개념적 이해와 전이</strong>를 강조합니다.</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <div class="card-header">
+            <div class="card-icon" style="background:var(--mint-tint);">🔗</div>
+            <div class="card-header-text"><h3>교과 융합</h3><p>CROSS-CURRICULAR</p></div>
+          </div>
+          <div class="card-body">
+            <p>교과 간 연계·융합 활동을 통해 실생활 문제해결 경험을 강화하고, 창의적 체험활동과의 유기적 연계를 도모합니다.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- progress bars -->
+      <div style="margin-top:28px;background:var(--bg-surface);border:var(--border-thick);border-radius:var(--radius-card);box-shadow:var(--shadow-card);padding:28px;">
+        <h3 style="font-size:16px;font-weight:800;margin-bottom:20px;">📊 주요 교과 시수 비율</h3>
+        <div class="progress-section">
+          <div class="progress-item">
+            <span class="progress-label">국어·한글교육</span>
+            <div class="p-track"><div class="p-fill" style="background:var(--coral);" data-width="88%">88%</div></div>
+          </div>
+          <div class="progress-item">
+            <span class="progress-label">수학·STEAM</span>
+            <div class="p-track"><div class="p-fill" style="background:var(--yellow);color:var(--ink-primary);" data-width="72%">72%</div></div>
+          </div>
+          <div class="progress-item">
+            <span class="progress-label">안전·신체활동</span>
+            <div class="p-track"><div class="p-fill" style="background:var(--mint);" data-width="65%">65%</div></div>
+          </div>
+          <div class="progress-item">
+            <span class="progress-label">창의적 체험활동</span>
+            <div class="p-track"><div class="p-fill" style="background:var(--purple);" data-width="56%">56%</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 교수학습 방향 -->
+    <div class="tab-panel" data-panel="teaching">
+      <div class="card-grid">
+        <div class="info-card">
+          <div class="card-header">
+            <div class="card-icon" style="background:var(--blue-tint);">🎯</div>
+            <div class="card-header-text"><h3>학생 주도 학습</h3><p>STUDENT-LED</p></div>
+          </div>
+          <div class="card-body">
+            <p>학생이 학습 목표·과정·방법을 함께 계획하고 성찰하는 <strong>학생 주도 프로젝트 학습</strong>을 강조합니다.</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <div class="card-header">
+            <div class="card-icon" style="background:var(--purple-tint);">🤖</div>
+            <div class="card-header-text"><h3>디지털·AI 활용</h3><p>DIGITAL LITERACY</p></div>
+          </div>
+          <div class="card-body">
+            <p>교과 학습에 디지털 도구·AI를 적극 활용하고, 미디어 리터러시를 기르는 환경을 마련합니다.</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <div class="card-header">
+            <div class="card-icon" style="background:var(--yellow-tint);">🌱</div>
+            <div class="card-header-text"><h3>생태 전환 교육</h3><p>ECO EDUCATION</p></div>
+          </div>
+          <div class="card-body">
+            <p>기후위기 대응, 지속 가능한 발전, 생태 감수성을 모든 교과와 창체에 융합하여 지속 가능한 미래 역량을 함양합니다.</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <div class="card-header">
+            <div class="card-icon" style="background:var(--mint-tint);">💬</div>
+            <div class="card-header-text"><h3>협력적 탐구</h3><p>COLLABORATIVE</p></div>
+          </div>
+          <div class="card-body">
+            <p>소그룹 토론·협력 프로젝트를 통해 의사소통 역량과 공동체 역량을 동시에 개발하는 수업을 설계합니다.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 평가 방향 -->
+    <div class="tab-panel" data-panel="eval">
+      <div class="card-grid">
+        <div class="info-card">
+          <div class="card-header">
+            <div class="card-icon" style="background:var(--coral-tint);">📋</div>
+            <div class="card-header-text"><h3>과정 중심 평가</h3><p>FORMATIVE ASSESSMENT</p></div>
+          </div>
+          <div class="card-body">
+            <p>결과보다 <strong>학습 과정</strong>을 평가하고, 학생이 자신의 성장을 인식할 수 있도록 피드백 중심으로 운영합니다.</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <div class="card-header">
+            <div class="card-icon" style="background:var(--blue-tint);">🗂</div>
+            <div class="card-header-text"><h3>수행 평가 다양화</h3><p>PERFORMANCE</p></div>
+          </div>
+          <div class="card-body">
+            <p>포트폴리오, 프레젠테이션, 토론·협력 활동 등 다양한 수행 방식을 활용해 역량 중심 평가를 실현합니다.</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <div class="card-header">
+            <div class="card-icon" style="background:var(--purple-tint);">🔄</div>
+            <div class="card-header-text"><h3>환류와 성장</h3><p>FEEDBACK LOOP</p></div>
+          </div>
+          <div class="card-body">
+            <p>평가 결과를 수업 개선과 학생 성장 지원에 직접 환류하고, 1~2학년은 수치 성적 없이 서술식 성장 기록으로 운영합니다.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div><!-- /tab-group -->
+</section>
+
+<!-- ===== PDF SECTION ===== -->
+<section id="pdf-section" style="background:var(--blue-tint);border-radius:0;max-width:none;padding:60px 32px;">
+  <div style="max-width:1200px;margin:0 auto;">
+    <div class="reveal">
+      <span class="section-kicker kicker-blue">📄 핵심요약 PDF</span>
+      <h2 class="section-title">전체 요약본 보기</h2>
+      <p class="section-desc">아래에서 PDF를 직접 읽거나, 다운로드하여 보관하세요.</p>
+    </div>
+
+    <div class="pdf-container reveal reveal-delay-1">
+      <!-- sidebar nav -->
+      <div class="pdf-sidebar">
+        <div class="pdf-page-nav" id="thumb-nav">
+          <h4>페이지</h4>
+          <!-- JS로 채워짐 -->
+        </div>
+        <div style="margin-top:16px;text-align:center;">
+          <a href="assets/핵심요약.pdf" download class="btn btn-secondary" style="width:100%;justify-content:center;">
+            ⬇ PDF 다운로드
+          </a>
+        </div>
+      </div>
+
+      <!-- main canvas -->
+      <div class="pdf-main">
+        <div id="pdf-canvas-wrapper">
+          <canvas id="pdf-canvas"></canvas>
+        </div>
+        <div class="pdf-controls">
+          <button class="btn btn-outline" id="prev-page" style="border-radius:var(--radius-pill);padding:8px 20px;font-size:13px;">◀ 이전</button>
+          <span class="pdf-page-info" id="page-info">— / —</span>
+          <button class="btn btn-primary" id="next-page" style="border-radius:var(--radius-pill);padding:8px 20px;font-size:13px;">다음 ▶</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ROADMAP SECTION ===== -->
+<section id="roadmap-section">
+  <div class="reveal">
+    <span class="section-kicker kicker-purple">🗺 적용 로드맵</span>
+    <h2 class="section-title">단계별 현장 적용 계획</h2>
+    <p class="section-desc">2024년부터 2027년까지 학년별 순차 적용 일정을 확인하세요.</p>
+  </div>
+
+  <div class="roadmap reveal reveal-delay-1">
+    <div class="step-card">
+      <div class="step-pill" style="background:var(--coral);">STEP 1 · 2025년</div>
+      <div class="step-body">
+        <h4>1·2학년 적용</h4>
+        <p>통합교과 개편, 한글교육 강화, 안전한 생활 정규 편성. 학교별 연수 및 교재 개발 완료.</p>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-pill" style="background:var(--yellow);color:var(--ink-primary);">STEP 2 · 2026년</div>
+      <div class="step-body">
+        <h4>3·4학년 적용</h4>
+        <p>교과 핵심 아이디어 중심 재구성 완료. 디지털 리터러시 통합 수업 운영 본격화.</p>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-pill" style="background:var(--blue);">STEP 3 · 2027년</div>
+      <div class="step-body">
+        <h4>5·6학년 적용</h4>
+        <p>진로 연계 활동 강화, 프로젝트 수업 전면 도입. 중학교 연계 교육과정 준비 병행.</p>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-pill" style="background:var(--purple);">STEP 4 · 이후</div>
+      <div class="step-body">
+        <h4>전면 안정화</h4>
+        <p>전 학년 완전 적용 후 성과 모니터링, 현장 환류 반영, 교육과정 개선 사이클 운영.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHECKLIST SECTION ===== -->
+<section id="checklist-section" style="background:var(--yellow-tint);max-width:none;padding:60px 32px;">
+  <div style="max-width:1200px;margin:0 auto;">
+    <div class="reveal">
+      <span class="section-kicker kicker-yellow">✅ 교사 체크리스트</span>
+      <h2 class="section-title">초등 교사 준비 항목</h2>
+      <p class="section-desc">새 교육과정 적용 전 확인해야 할 핵심 사항들을 체크하세요.</p>
+    </div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;" class="reveal reveal-delay-1">
+      <!-- 수업 준비 -->
+      <div>
+        <div style="background:var(--bg-surface);border:var(--border-thick);border-radius:var(--radius-card);box-shadow:var(--shadow-card);padding:24px;">
+          <h3 style="font-size:16px;font-weight:800;margin-bottom:16px;padding-bottom:12px;border-bottom:2px solid var(--ink-primary);">📚 수업 준비</h3>
+          <ul class="checklist">
+            <li>
+              <span class="check-icon" style="background:var(--coral-tint);color:var(--coral);">✓</span>
+              <span>교과별 <strong>핵심 아이디어</strong> 파악 및 수업 재구성 계획 수립</span>
+            </li>
+            <li>
+              <span class="check-icon" style="background:var(--yellow-tint);color:var(--ink-primary);">✓</span>
+              <span>1~2학년 <strong>통합교과 주제 중심</strong> 연간 수업 계획서 작성</span>
+            </li>
+            <li>
+              <span class="check-icon" style="background:var(--mint-tint);color:var(--mint);">✓</span>
+              <span><strong>디지털 도구</strong>(패들렛, 클래스카드 등) 활용 계획 마련</span>
+            </li>
+            <li>
+              <span class="check-icon" style="background:var(--blue-tint);color:var(--blue);">✓</span>
+              <span>교과 융합 <strong>프로젝트 수업</strong> 주제 1개 이상 개발</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 평가 준비 -->
+      <div>
+        <div style="background:var(--bg-surface);border:var(--border-thick);border-radius:var(--radius-card);box-shadow:var(--shadow-card);padding:24px;">
+          <h3 style="font-size:16px;font-weight:800;margin-bottom:16px;padding-bottom:12px;border-bottom:2px solid var(--ink-primary);">📝 평가 준비</h3>
+          <ul class="checklist">
+            <li>
+              <span class="check-icon" style="background:var(--purple-tint);color:var(--purple);">✓</span>
+              <span><strong>과정 중심 평가</strong> 루브릭 초안 작성 (교과별 1종 이상)</span>
+            </li>
+            <li>
+              <span class="check-icon" style="background:var(--coral-tint);color:var(--coral);">✓</span>
+              <span>학생 <strong>포트폴리오</strong> 보관·관리 체계(디지털/오프라인) 구축</span>
+            </li>
+            <li>
+              <span class="check-icon" style="background:var(--yellow-tint);color:var(--ink-primary);">✓</span>
+              <span>학기 말 <strong>성장 서술식 기록</strong> 양식 확인 및 연습</span>
+            </li>
+            <li>
+              <span class="check-icon" style="background:var(--mint-tint);color:var(--mint);">✓</span>
+              <span>교사 <strong>자기평가·동료평가</strong> 사이클 학교 내 협의</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 연수 및 협력 -->
+      <div>
+        <div style="background:var(--bg-surface);border:var(--border-thick);border-radius:var(--radius-card);box-shadow:var(--shadow-card);padding:24px;">
+          <h3 style="font-size:16px;font-weight:800;margin-bottom:16px;padding-bottom:12px;border-bottom:2px solid var(--ink-primary);">🤝 연수 및 협력</h3>
+          <ul class="checklist">
+            <li>
+              <span class="check-icon" style="background:var(--blue-tint);color:var(--blue);">✓</span>
+              <span>교육청 주관 <strong>2022 개정 교육과정 직무 연수</strong> 이수</span>
+            </li>
+            <li>
+              <span class="check-icon" style="background:var(--purple-tint);color:var(--purple);">✓</span>
+              <span>학년별 <strong>전문적 학습 공동체</strong>(PLC) 구성 및 정기 모임</span>
+            </li>
+            <li>
+              <span class="check-icon" style="background:var(--coral-tint);color:var(--coral);">✓</span>
+              <span>학부모 대상 <strong>교육과정 설명회</strong> 자료 준비</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 환경 조성 -->
+      <div>
+        <div style="background:var(--bg-surface);border:var(--border-thick);border-radius:var(--radius-card);box-shadow:var(--shadow-card);padding:24px;">
+          <h3 style="font-size:16px;font-weight:800;margin-bottom:16px;padding-bottom:12px;border-bottom:2px solid var(--ink-primary);">🏫 학습 환경 조성</h3>
+          <ul class="checklist">
+            <li>
+              <span class="check-icon" style="background:var(--yellow-tint);color:var(--ink-primary);">✓</span>
+              <span>교실 내 <strong>학생 주도 활동 공간</strong>(모둠 토론 배치) 재구성</span>
+            </li>
+            <li>
+              <span class="check-icon" style="background:var(--mint-tint);color:var(--mint);">✓</span>
+              <span>교내 <strong>생태 환경 체험</strong> 공간(텃밭, 자연 관찰 코너) 확보</span>
+            </li>
+            <li>
+              <span class="check-icon" style="background:var(--blue-tint);color:var(--blue);">✓</span>
+              <span>학급 <strong>디지털 기기</strong>(태블릿·노트북) 사용 규칙 협의 수립</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CLOSING SECTION ===== -->
+<div class="closing-section">
+  <div class="rainbow-bar"><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="closing-inner">
+    <span class="section-kicker" style="background:var(--yellow);color:var(--ink-primary);display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;padding:5px 16px;border-radius:999px;border:2px solid var(--ink-primary);box-shadow:2px 3px 0 var(--ink-primary);margin-bottom:14px;">THANK YOU</span>
+    <h2 class="section-title" style="color:#fff;">함께 만들어 가는<br>더 나은 교육</h2>
+    <p class="section-desc" style="color:rgba(255,255,255,0.75);">2022 개정 교육과정은 교사와 학생이 함께 성장하는 교육을 지향합니다.</p>
+
+    <div class="closing-card">
+      <div style="font-size:28px;margin-bottom:12px;">🏫</div>
+      <h3 style="font-size:20px;font-weight:800;color:var(--ink-primary);">관련 자료 다운로드</h3>
+      <p>핵심요약 PDF와 모션그래픽 영상을 저장하여 학교 현장에서 활용하세요.</p>
+      <div style="display:flex;gap:12px;justify-content:center;margin-top:20px;flex-wrap:wrap;">
+        <a href="assets/핵심요약.pdf" download class="btn btn-secondary">📄 PDF 다운로드</a>
+        <a href="assets/요약모션그래픽.mp4" download class="btn btn-outline">🎬 MP4 다운로드</a>
+      </div>
+      <div class="contact-pill">
+        🌐 2022 개정 교육과정 총론 초등학교 교사 가이드
+      </div>
+    </div>
+  </div>
+  <div class="rainbow-bar"><span></span><span></span><span></span><span></span><span></span></div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-brand">📚 2022 개정 교육과정 총론 — 초등학교 교사 가이드</div>
+  <p>Playful Neo-Brutalism Design System · DESIGN.md 적용 · PDF.js 기반 인터랙티브 웹</p>
+</footer>
+
+<!-- Back to top -->
+<a href="#top" class="back-to-top" id="back-to-top" title="맨 위로">↑</a>
+
+<!-- ===== SCRIPTS ===== -->
+<script src="app.js"></script>
+
+</body>
+</html>
